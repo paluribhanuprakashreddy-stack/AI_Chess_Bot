@@ -69,8 +69,8 @@ def main():
      moveMade = False
      animate = False
      gameOver = False
-     PlayerOne = False
-     PlayerTwo = True
+     PlayerOne = True
+     PlayerTwo = False
      LoadImages()
      LoadSounds()
      running = True
